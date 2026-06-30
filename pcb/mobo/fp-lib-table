@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "local") (type "KiCad") (uri "/home/lmnc/Documents/kicad/regolo/pcb/components/local.pretty") (options "") (descr ""))
+)

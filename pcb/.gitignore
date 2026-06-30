@@ -1,0 +1,17 @@
+# KiCad / PCB project files
+# Keep source files tracked (.kicad_sch, .kicad_pcb, .kicad_pro, libraries)
+# Ignore local settings, autosaves, backups, and router/temp artifacts
+
+**/fp-info-cache
+**/*-backups/
+**/_autosave-*
+**/*.kicad_prl
+**/*.kicad_pro-bak
+**/*.kicad_pcb-bak
+**/*.kicad_sch-bak
+**/*.bak
+**/*.bck
+**/*.000
+**/*.net
+**/*.dsn
+**/*.ses
